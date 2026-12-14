@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this Bayesian search-priority synthesis, code, or results, please cite it as below."
+type: software
+title: "MH370 100-Million-Sample Vectorized Bayesian Master Grid and Exact Negative-Evidence Search Conditioning"
+version: 1.0.0
+date-released: 2026-12-14
+license: CC-BY-4.0
+repository-code: "https://github.com/rpinho/mh370-100m-mc-master-grid-2026"
+authors:
+  - family-names: Pinho
+    given-names: Ricardo
+    orcid: "https://orcid.org/0009-0006-2744-2599"
+keywords:
+  - MH370
+  - Bayesian search theory
+  - negative evidence
+  - Monte Carlo
+  - Inmarsat 7th Arc
+  - sonar probability of detection
+  - AusSeabed
+  - Ocean Infinity

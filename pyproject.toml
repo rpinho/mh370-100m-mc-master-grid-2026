@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mh370-100m-mc-master-grid"
+version = "0.1.0"
+description = "100-Million-Sample Vectorized MH370 Bayesian Master Grid & Exact Negative-Evidence Search Conditioning"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
