@@ -1,5 +1,7 @@
 # MH370 100-Million-Sample Vectorized Bayesian Master Grid (`mh370-100m-mc-master-grid-2026`)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25172634.svg)](https://doi.org/10.5281/zenodo.25172634)
+
 > **SOCIAL EMBARGO: no X/social until Ricardo's green light**
 
 A pre-registered ([`FREEZE.md`](FREEZE.md)), **100,000,000-sample (`1e8`) zero-truncation vectorized Bayesian search-priority synthesis** for Malaysia Airlines Flight MH370 combining exact Inmarsat-3F1 7th-Arc curvilinear coordinates (`s ∈ [-360, +500] NM`, `d ∈ [-80, +140] NM`, `2 × 2 NM` fine cells), multi-observable physical likelihoods evaluated at exact impact latitude, and pixel-level negative-evidence conditioning across **all** past underwater sonar searches (ATSB Phase-2 4-layer 5 m AusSeabed mosaic + GMRT terrain-degraded POD + Ocean Infinity 2018 + Ocean Infinity 2025–26 Armada Phases 1–4).
@@ -44,6 +46,14 @@ PYTHONPATH=src pytest -v
 PYTHONPATH=src python -m mh370_100m.mc_engine
 PYTHONPATH=src python -m mh370_100m.plot_priority_map
 ```
+
+## Citation
+
+If you use this Bayesian search-priority synthesis, code, or results, please cite:
+
+> Pinho, R. (2026). *MH370 100-Million-Sample Vectorized Bayesian Master Grid and Exact Negative-Evidence Search Conditioning* (Version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25172634 (Concept DOI: https://doi.org/10.5281/zenodo.25172633)
+
+See [`CITATION.cff`](CITATION.cff) for machine-readable citation metadata.
 
 ## Authorship & AI-Assistance Disclosure
 

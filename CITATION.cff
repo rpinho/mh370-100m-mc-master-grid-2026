@@ -3,9 +3,17 @@ message: "If you use this Bayesian search-priority synthesis, code, or results, 
 type: software
 title: "MH370 100-Million-Sample Vectorized Bayesian Master Grid and Exact Negative-Evidence Search Conditioning"
 version: 1.0.0
+doi: "10.5281/zenodo.25172634"
 date-released: 2026-12-14
 license: CC-BY-4.0
 repository-code: "https://github.com/rpinho/mh370-100m-mc-master-grid-2026"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25172634"
+    description: "Zenodo Version 1.0.0 DOI"
+  - type: doi
+    value: "10.5281/zenodo.25172633"
+    description: "Zenodo Concept DOI (all versions)"
 authors:
   - family-names: Pinho
     given-names: Ricardo
